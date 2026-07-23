@@ -1,0 +1,481 @@
+/* ===========================
+   CONFIGURACIÓN GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#050505;
+    color:white;
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+}
+
+/* ===========================
+   FONDO
+=========================== */
+
+#background{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:
+    radial-gradient(circle at top,
+    #202020 0%,
+    #0d0d0d 35%,
+    #050505 100%);
+
+    z-index:-3;
+
+}
+
+/* ===========================
+   ESTRELLAS
+=========================== */
+
+#stars{
+
+    position:fixed;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(white 1px, transparent 1px);
+
+    background-size:45px 45px;
+
+    opacity:.25;
+
+    animation:starsMove 60s linear infinite;
+
+    z-index:-2;
+
+}
+
+@keyframes starsMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-300px);
+
+    }
+
+}
+
+/* ===========================
+   CONTENEDOR PRINCIPAL
+=========================== */
+
+main{
+
+    width:100%;
+    height:100vh;
+
+}
+
+/* ===========================
+   PANTALLAS
+=========================== */
+
+.screen{
+
+    display:none;
+
+    width:100%;
+    height:100vh;
+
+    padding:30px;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+}
+
+.screen.active{
+
+    display:flex;
+
+}
+
+/* ===========================
+   BIENVENIDA
+=========================== */
+
+.welcome-content{
+
+    text-align:center;
+
+    max-width:700px;
+
+}
+
+.subtitle{
+
+    font-size:18px;
+
+    color:#cccccc;
+
+    margin-bottom:20px;
+
+}
+
+.title{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:60px;
+
+    line-height:1.1;
+
+    margin-bottom:20px;
+
+}
+
+.title span{
+
+    color:#ff4b6e;
+
+}
+
+.description{
+
+    font-size:18px;
+
+    color:#d5d5d5;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+
+}
+
+/* ===========================
+   BOTÓN
+=========================== */
+
+#startBtn{
+
+    margin-top:40px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    font-family:'Poppins',sans-serif;
+
+    color:white;
+
+    cursor:pointer;
+
+    background:linear-gradient(135deg,#ff4d79,#ff7aa2);
+
+    box-shadow:
+        0 0 20px rgba(255,77,121,.45),
+        0 8px 25px rgba(0,0,0,.35);
+
+    transition:.35s;
+
+}
+
+#startBtn:hover{
+
+    transform:scale(1.06);
+
+    box-shadow:
+        0 0 30px rgba(255,77,121,.7),
+        0 10px 30px rgba(0,0,0,.45);
+
+}
+#startBtn:active{
+
+    transform:scale(.96);
+
+}
+/* ===========================
+   GALERÍA
+=========================== */
+
+.photo-container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+#photo{
+
+    width:90%;
+    max-width:420px;
+
+    border-radius:20px;
+
+    border:3px solid rgba(255,255,255,.15);
+
+    box-shadow:
+        0 0 30px rgba(0,0,0,.5);
+
+    transition:.6s;
+
+}
+#photo:hover{
+
+    transform:scale(1.02);
+
+}
+#photoMessage{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    line-height:1.7;
+
+    max-width:700px;
+
+}
+
+#gallery small{
+
+    margin-top:25px;
+
+    color:#bbbbbb;
+
+    font-size:14px;
+
+    letter-spacing:1px;
+
+}
+/* ===========================
+   PANTALLA FINAL
+=========================== */
+
+#finalScreen{
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:#050505;
+
+}
+
+.final-message h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:46px;
+
+    color:#ffffff;
+
+    line-height:1.4;
+
+    text-shadow:0 0 25px rgba(255,75,110,.35);
+
+    animation:fadeFinal 2.5s ease;
+
+}
+
+@keyframes fadeFinal{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+/* ===========================
+   CONTADOR
+=========================== */
+
+#counter h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:42px;
+
+    margin-bottom:40px;
+
+}
+
+.counter-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:20px;
+
+    width:100%;
+    max-width:420px;
+
+}
+
+.box{
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+}
+
+.box span{
+
+    display:block;
+
+    font-size:36px;
+
+    font-weight:600;
+
+    color:#ff4b6e;
+
+}
+
+.box small{
+
+    color:#d0d0d0;
+
+}
+
+/* ===========================
+   CARTA
+=========================== */
+
+.letter-box{
+
+    width:92%;
+    max-width:800px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:35px;
+
+}
+
+.letter-box h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:42px;
+
+}
+
+#typedLetter{
+
+    white-space:pre-line;
+
+    font-size:18px;
+
+    line-height:2;
+
+    color:#f2f2f2;
+
+}
+
+.letter-box h3{
+
+    margin-top:40px;
+
+    text-align:right;
+
+    color:#ff4b6e;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:600px){
+
+    .title{
+
+        font-size:44px;
+
+    }
+
+    .description{
+
+        font-size:16px;
+
+    }
+
+    #counter h2{
+
+        font-size:34px;
+
+    }
+
+    .box span{
+
+        font-size:28px;
+
+    }
+
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>500 Días ❤️</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Fondo -->
+    <div id="background"></div>
+
+    <!-- Estrellas -->
+    <div id="stars"></div>
+
+    <!-- Contenedor principal -->
+    <main id="app">
+
+        <!-- ========================= -->
+        <!-- Pantalla de Bienvenida -->
+        <!-- ========================= -->
+
+        <section id="welcome" class="screen active">
+
+            <div class="welcome-content">
+
+                <h3 class="subtitle">
+                    Para la persona que más amo
+                </h3>
+
+                <h1 class="title">
+                    Felices
+                    <span>500 Días</span>
+                </h1>
+
+                <p class="description">
+
+                    Cada momento contigo ha sido
+                    un recuerdo que quiero guardar
+                    para siempre.
+
+                </p>
+
+                <button id="startBtn">
+
+                    Comenzar nuestra historia ❤️
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- Galería -->
+        <!-- ========================= -->
+
+        <section id="gallery" class="screen">
+
+            <div class="photo-container">
+
+                <img
+                    id="photo"
+                    src=""
+                    alt="Nuestra historia">
+                  <div class="photo-overlay"
+  >
+
+    <p id="photoMessage"></p>
+
+</div>
+                  
+            </div>
+
+            <small>
+
+                Toca la pantalla para continuar
+
+            </small>
+
+        </section>
+        <section id="finalScreen" class="screen" style="display:none;">
+    <div class="final-message">
+        <h1>Y esta historia apenas comienza... ❤️</h1>
+    </div>
+</section>
+
+        <!-- ========================= -->
+        <!-- Contador -->
+        <!-- ========================= -->
+
+        <section id="counter" class="screen" style="display:none;">
+
+            <h2>
+
+                Nuestro tiempo juntos ❤️
+
+            </h2>
+
+            <div class="counter-grid">
+
+                <div class="box">
+
+                    <span id="days">0</span>
+
+                    <small>Días</small>
+
+                </div>
+
+                <div class="box">
+
+                    <span id="hours">0</span>
+
+                    <small>Horas</small>
+
+                </div>
+
+                <div class="box">
+
+                    <span id="minutes">0</span>
+
+                    <small>Minutos</small>
+
+                </div>
+
+                <div class="box">
+
+                    <span id="seconds">0</span>
+
+                    <small>Segundos</small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- Carta -->
+        <!-- ========================= -->
+
+        <section id="letter" class="screen">
+
+            <div class="letter-box">
+
+                <h2>
+
+                    Para ti ❤️
+
+                </h2>
+
+                <p id="typedLetter"></p>
+
+                <h3>
+
+                    Con todo mi amor,
+                    <br>
+                    Tu futuro Esposo, Jared ❤️
+
+                </h3>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Música -->
+    <audio
+        id="music"
+        preload="auto">
+
+        <source
+            src="audio/Compartir.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
